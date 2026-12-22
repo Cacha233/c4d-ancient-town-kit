@@ -4,9 +4,9 @@
 
 用一套可编辑的预设搭建古风街市。可以从一栋楼开始，也可以整组取用双楼廊桥、高台梯廊或临水河埠。已在 Cinema 4D 2025.1.2 中验证，使用 C4D 标准渲染器，无需 Octane。
 
-[**前往 Releases 下载完整工程**](https://github.com/Cacha233/c4d-ancient-town-kit/releases)
+[**下载完整 C4D 工程与贴图（ZIP，658 MiB）**](https://github.com/Cacha233/c4d-ancient-town-kit/releases/download/v20-std.1/c4d-ancient-town-v20-standard-v01.zip)　·　[查看发布页](https://github.com/Cacha233/c4d-ancient-town-kit/releases/tag/v20-std.1)
 
-请在发布页的 **Assets** 中选择 `c4d-ancient-town-v20-standard-v01.zip`。GitHub 自动生成的 **Source code** 和仓库的 **Download ZIP** 均不含完整工程与贴图。
+也可在发布页的 **Assets** 中选择 `c4d-ancient-town-v20-standard-v01.zip`。GitHub 自动生成的 **Source code** 和仓库的 **Download ZIP** 均不含完整工程与贴图。
 
 [浏览 73 个预设](预设图鉴.md)　·　[打开 AI 拼装手册](AI/README.md)　·　[查询参数索引](AI/catalog_v20.json)
 
