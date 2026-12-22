@@ -8,6 +8,8 @@
 
 请在发布页的 **Assets** 中选择 `c4d-ancient-town-v20-standard-v01.zip`。GitHub 自动生成的 **Source code** 和仓库的 **Download ZIP** 均不含完整工程与贴图。
 
+[浏览 73 个预设](预设图鉴.md)　·　[打开 AI 拼装手册](AI/README.md)　·　[查询参数索引](AI/catalog_v20.json)
+
 ## 组合预设
 
 | I01　双楼接廊桥 | I02　高台接梯廊 | I03　河埠与小舟 |
