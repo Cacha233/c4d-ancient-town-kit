@@ -8,6 +8,12 @@
 
 请在发布页的 **Assets** 中选择 `c4d-ancient-town-v20-standard-v01.zip`。GitHub 自动生成的 **Source code** 和仓库的 **Download ZIP** 均不含完整工程与贴图。
 
+## 组合预设
+
+| I01　双楼接廊桥 | I02　高台接梯廊 | I03　河埠与小舟 |
+| :---: | :---: | :---: |
+| ![双楼接廊桥](预设预览/I01.png) | ![高台接梯廊](预设预览/I02.png) | ![河埠与小舟](预设预览/I03.png) |
+
 ## 快速开始
 
 1. 将压缩包完整解压到同一目录。保留工程旁的 `tex/GF20_STD01/` 文件夹，里面有 160 张贴图。
@@ -17,7 +23,7 @@
 
 ## 脚本与 AI
 
-解压后先读 `AI/README.md`，再用 `AI/catalog_v20.json` 查询编号和参数。`AI/ancient_v20.py` 提供预设选择面板和 Python 接口，可在 C4D 脚本管理器中运行。
+解压后先读 [AI 拼装手册](AI/README.md)，再用 [预设索引](AI/catalog_v20.json) 查询编号和参数。[ancient_v20.py](AI/ancient_v20.py) 提供预设选择面板和 Python 接口，可在 C4D 脚本管理器中运行。
 
 ## 文件校验
 
